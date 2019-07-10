@@ -1,1 +1,1 @@
-Welcome to the OptiFabric wiki!
+[Install Tutorial](/Installation-Tutorial)

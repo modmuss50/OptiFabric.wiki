@@ -1,1 +1,1 @@
-[Install Tutorial](/Installation-Tutorial)
+[Install Tutorial](/wiki/Install-Tutorial)

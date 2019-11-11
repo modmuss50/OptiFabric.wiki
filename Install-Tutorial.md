@@ -14,11 +14,11 @@ Use [this](https://fabricmc.net/wiki/tutorial:install_with_multimc) tutorial to 
 
 Use [this](https://fabricmc.net/wiki/tutorial:install_with_minecraft_launcher) tutorial to create a new instance using the MC Launcher. 
 
-For the rest of the tutorial we will use a MC/Fabric 1.14.3 instance as an example. You may need newer file versions for newer MC versions.
+For the rest of the tutorial we will use a MC/Fabric 1.14.4 instance as an example. You may need newer file versions for newer MC versions.
 
 ## STEP 2: Download OptiFine
 
-Get the latest OptiFine installer for Minecraft 1.14.3 from here: [OptiFine downloads](https://OptiFine.net/downloads)
+Get the latest OptiFine installer for Minecraft 1.14.4 from here: [OptiFine downloads](https://OptiFine.net/downloads)
 
 The OptiFine Installer should be placed in the instance ''mods'' folder
 
@@ -28,13 +28,13 @@ There is no need to run the OptiFine Installer you downloaded, or to extract the
 
 Optifabric is a mod that can be used to run OptiFine on the Fabric Mod Loader. It does this by taking the official OptiFine mod and making it compatible with the Fabric Mod Loader at runtime.
 
-Get the latest version of Optifabric for Minecraft 1.14.3 from here: [Optifabric downloads](https://www.curseforge.com/minecraft/mc-mods/optifabric/files/all)
+Get the latest version of Optifabric for Minecraft 1.14.4 from here: [Optifabric downloads](https://www.curseforge.com/minecraft/mc-mods/optifabric/files/all)
 
 The Optifabric jar file should be placed in the instance ''mods'' folder
 
 ## STEP 4: Update Fabric-API
 
-Get the latest version of the Fabric API for Minecraft 1.14.3 from here: [Fabric API downloads](https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/all)
+Get the latest version of the Fabric API for Minecraft 1.14.4 from here: [Fabric API downloads](https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/all)
 
 The Fabric API jar file should be placed in the instance ''mods'' folder
 
